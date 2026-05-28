@@ -1,0 +1,13 @@
+<resources>
+    <color name="bg_app">#F6F8FB</color>
+    <color name="ink">#18212F</color>
+    <color name="muted">#667085</color>
+    <color name="primary">#255D91</color>
+    <color name="primary_dark">#17446D</color>
+    <color name="unique">#2F8F5B</color>
+    <color name="annual">#B66A21</color>
+    <color name="both">#7254A6</color>
+    <color name="danger">#B42318</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="stroke">#D6DEE8</color>
+</resources>
